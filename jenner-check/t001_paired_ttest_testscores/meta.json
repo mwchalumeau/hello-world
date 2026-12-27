@@ -1,0 +1,1 @@
+{"bundle":"t001_paired_ttest_testscores","source_file":"CTA4Option1SASHypothesisTesting.sas","source_blob_sha":"d80d6f7dda613484d87273a5694411fc51d7054c","source_commit":"47832b785cee1157bda53bed8142968ab3f021b9","notes":"Paired t-test on 12 before/after test scores; script byte-identical to upstream, autoexec only caps obs."}
